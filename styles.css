@@ -1,0 +1,60 @@
+body {
+    color: white;
+    background: black;
+    margin: 10px;
+   font-family: "Lobster Two", sans-serif;
+}
+
+header {
+border: solid 1px red;
+padding: 10px;
+font-size: 20px;
+color: brown;
+}
+
+.chamada {
+    background: rgb(60, 0, 0);
+    padding-bottom: 20px;
+    padding-top: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.chamada-texto {
+margin-right: 3%;
+}
+
+h1 {
+font-size:40px;
+}
+
+p{
+  font-size: 20px;
+}
+
+.video {
+    display: flex;
+    overflow-x: auto;
+    gap: 5px;
+}
+
+.categoria {
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.categoria h2 {
+ color: white;
+ display: flex;
+  justify-content: center;
+}
+
+.video img {
+    opacity: 0.5;
+    height: 150px
+}
+
+.video img:hover {
+    opacity: 1.0;
+    border: 1px solid black;
+}
